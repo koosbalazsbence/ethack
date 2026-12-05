@@ -20,7 +20,7 @@ ss -tlpn
 dirb http://$TARGET /usr/share/wordlists/dirb/common.txt
 
 # Kifejezetten az /admin/ alkönyvtár pásztázása
-dirb http://<TARGET_IP>/admin/ /usr/share/wordlists/dirb/common.txt
+dirb http://$TARGET/admin/ /usr/share/wordlists/dirb/common.txt
 ```
 
 3. Hydra (Hitelesítési adatok tesztelése HTTP-n keresztül)
